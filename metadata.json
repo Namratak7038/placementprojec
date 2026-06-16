@@ -1,0 +1,6 @@
+{
+  "name": "AI Placement Preparation Coach",
+  "description": "An elite AI career mentor and placements roadmap system providing structural DSA targets, project suggestions, and mock interview checklists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
